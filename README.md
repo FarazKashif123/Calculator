@@ -22,7 +22,11 @@ Enter choice (1-6): 3
 Enter first number: 6
 Enter second number: 7
 6.0 * 7.0 = 42.0
+Do another calculation? (y/n): n
+Goodbye!
 ```
+
+The calculator keeps running until you answer anything other than `y`.
 
 ## Using the functions in your own code
 

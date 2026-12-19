@@ -65,4 +65,9 @@ def calculator():
 
 # Run the calculator only when this file is executed directly
 if __name__ == "__main__":
-    calculator()
+    while True:
+        calculator()
+        again = input("Do another calculation? (y/n): ").strip().lower()
+        if again != "y":
+            print("Goodbye!")
+            break
