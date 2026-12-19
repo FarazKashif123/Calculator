@@ -1,4 +1,4 @@
- #Function for addition
+# Function for addition
 def add(x, y):
     return x + y
 
@@ -43,5 +43,6 @@ def calculator():
     else:
         print("Invalid input")
 
-# Run the calculator
-calculator()
+# Run the calculator only when this file is executed directly
+if __name__ == "__main__":
+    calculator()
