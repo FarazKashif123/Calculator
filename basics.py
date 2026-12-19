@@ -17,7 +17,17 @@ def divide(x, y):
         return "Error! Division by zero."
     else:
         return x / y
-    
+
+# Function for exponentiation
+def power(x, y):
+    return x ** y
+
+# Function for modulus
+def modulus(x, y):
+    if y == 0:
+        return "Error! Modulus by zero."
+    return x % y
+
 # Main calculator function
 def calculator():
     print("Select operation:")
@@ -25,10 +35,12 @@ def calculator():
     print("2. Subtract")
     print("3. Multiply")
     print("4. Divide")
+    print("5. Power")
+    print("6. Modulus")
     
-    choice = input("Enter choice (1/2/3/4): ")
+    choice = input("Enter choice (1-6): ")
     
-    if choice in ['1', '2', '3', '4']:
+    if choice in ['1', '2', '3', '4', '5', '6']:
         try:
             num1 = float(input("Enter first number: "))
             num2 = float(input("Enter second number: "))
@@ -44,6 +56,10 @@ def calculator():
             print(f"{num1} * {num2} = {multiply(num1, num2)}")
         elif choice == '4':
             print(f"{num1} / {num2} = {divide(num1, num2)}")
+        elif choice == '5':
+            print(f"{num1} ^ {num2} = {power(num1, num2)}")
+        elif choice == '6':
+            print(f"{num1} % {num2} = {modulus(num1, num2)}")
     else:
         print("Invalid input")
 
