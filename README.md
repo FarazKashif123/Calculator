@@ -39,3 +39,9 @@ print(divide(10, 4))  # 2.5
 ## Requirements
 
 Python 3.6 or newer. No extra packages needed.
+
+## Running the tests
+
+```bash
+python -m unittest test_basics.py
+```
